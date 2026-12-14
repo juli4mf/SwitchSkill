@@ -1,0 +1,6 @@
+.env
+*.env.local
+target/
+bin/
+.mvn/wrapper/dists/
+*.log
